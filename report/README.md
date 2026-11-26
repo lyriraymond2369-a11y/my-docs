@@ -2,7 +2,7 @@
 
 ## 1. 基本信息
 
-- GitHub 登录名：wentao-2333
+- GitHub 登录名：lyriraymond2369-a11y
 - 姓名拼音：zhangwentao
 - 个人仓库地址：https://github.com/wentao-2333/my-docs
 - 最终网站地址：https://wentao-2333.github.io/my-docs/
